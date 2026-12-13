@@ -23,3 +23,4 @@ export 'src/core/responsive_core.dart';
 // Extensions: .ergoW, .ergoH, .ergoP, .ergoVGap, etc.
 export 'src/extensions/responsive_num_x.dart';
 // The ErgoLayout widget wrapper
+export 'src/widgets/ergo_layout.dart';
