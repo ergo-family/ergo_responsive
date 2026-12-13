@@ -1,9 +1,17 @@
 name: ergo_responsive
-description: "Pixel-perfect scaling, breakpoints, and adaptive layouts for Flutter without the bloat of screenutil."
+description: "Pixel-perfect UI scaling, breakpoints, and adaptive layouts for Flutter. Zero dependencies and collision-proof APIs."
 version: 1.0.0
+
 repository: https://github.com/ergo-family/ergo_responsive
 homepage: https://github.com/ergo-family/ergo_responsive
 issue_tracker: https://github.com/ergo-family/ergo_responsive/issues
+
+topics:
+  - responsive
+  - ui
+  - layout
+  - screen-util
+  - widgets
 
 environment:
   sdk: ^3.0.0
